@@ -16,7 +16,7 @@ A Python-based AI chatbot designed to act as your personal representative on you
 ├── app.py              # Main application entry point, Gemini agent logic, and tool definitions
 └── me/                 # Knowledge base directory
     ├── profile.pdf     # Exported LinkedIn profile
-    └── summary.pdf     # Personal career summary, background, and key experiences
+    └── summary.txt     # Personal career summary, background, and key experiences
 ```
 
 ## 🧠 Agent System Prompt
@@ -61,7 +61,7 @@ The agent is configured with the following system instructions to maintain chara
 5. **Add your personal documents:**
    Replace the files in the `me/` directory with your own career data:
    * `me/profile.pdf`: Your LinkedIn profile (exported as PDF).
-   * `me/summary.pdf`: A concise PDF summary of your background and skills.
+   * `me/summary.txt`: A concise text summary of your background and skills.
 
 ### Usage
 
