@@ -36,8 +36,8 @@ The agent is configured with the following system instructions to maintain chara
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
+   git clone https://github.com/omar-rafea/profile_chatbot.git
+   cd profile_chatbot
    ```
 
 2. **Create and activate a virtual environment (optional but recommended):**
@@ -60,7 +60,7 @@ The agent is configured with the following system instructions to maintain chara
 
 5. **Add your personal documents:**
    Replace the files in the `me/` directory with your own career data:
-   * `me/profile.pdf`: Your LinkedIn profile (exported as PDF).
+   * `me/profile.pdf`: Your profile (exported as PDF).
    * `me/summary.txt`: A concise text summary of your background and skills.
 
 ### Usage
