@@ -1,5 +1,12 @@
 # Personal AI Portfolio Assistant (Powered by Gemini)
 
+## Live Demo
+
+Try out the chatbot live on Hugging Face Spaces:
+https://huggingface.co/spaces/omar-rafea/career_conversation
+
+## Description
+
 A Python-based AI chatbot designed to act as your personal representative on your portfolio website. Powered by **Google Gemini** as an AI agent, this assistant answers visitor questions about your career, background, skills, and experience using your personal documents, while actively engaging potential clients or employers and capturing leads.
 
 ## ✨ Features
