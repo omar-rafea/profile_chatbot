@@ -63,6 +63,8 @@ The agent is configured with the following system instructions to maintain chara
    Create a `.env` file in the root directory and add your Gemini API key:
    ```env
    GEMINI_API_KEY=your_api_key_here
+   PUSHOVER_USER=your_pushover_user # should you use Pushover to push notifications to you mobile device
+   PUSHOVER_TOKEN=your_pushover_token
    ```
 
 5. **Add your personal documents:**
